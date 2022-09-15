@@ -1,0 +1,50 @@
+All Kinds Of Extra Ways To Get Inputs From The User Using Popup Prompts. 
+No Need To Dedicate A Small Part Of Your GUI For One Time Inputs. 
+Now Including Custom Buttons!
+
+# Text Input Prompt
+A Popup Prompt That Asks For A Text Input
+## Initialize
+```csharp
+var input = ExInput(window Parent, title, propmptText, defaultValue, basicButtons[])
+```
+## Usage
+```csharp
+// Shows The Prompt And Returns Whether The User Accepted The Prompt Or Canceled
+var userRes = input.Show();
+// Value That The User Typed In Or Your Default Value
+var value = input.Value;
+```
+## Other Notes
+Standard Text Input Prompt
+
+# Combo Input Prompt
+A Text Input Prompt, But With Choices
+## Initialize
+```csharp
+var input = ExInput(window Parent, title, propmptText, values[], defaultIndex, ifUserCanInput, basicButtons[])
+```
+## Usage
+```csharp
+// Shows The Prompt And Returns Whether The User Accepted The Prompt Or Canceled
+var userRes = input.Show();
+// Value That The User Typed In Or Selected Or Your Default Value
+var value = input.Value;
+```
+## Other Notes
+Useful If You Want The User To Pick A Option.
+A Advanced Model Of The Text Input Prompt
+
+# Message Input Prompt
+A Message Box
+## Initialize
+```csharp
+var input = ExInput(window Parent, title, propmptText, icon, basicButtons[])
+```
+## Usage
+```csharp
+// Shows The Prompt And Returns Whether The User Accepted The Prompt Or Canceled
+var userRes = input.Show();
+```
+## Other Notes
+Not Much Different Than MessagBox.Show() Other Than The Custom Buttons
