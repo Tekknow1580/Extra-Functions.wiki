@@ -1,5 +1,5 @@
-Welcome to the Extra-Functions wiki!
+# Extra Functions Wiki
 
-* Extras
+* [Extras](Extras)
 * ExInputs
 * ExComponents
