@@ -1,8 +1,4 @@
-# Components
+# Controls
 * [ExComponents](ExComponents)
-
-# Ojects
 * [ExInputs](ExInputs)
-
-# Functions
 * [Extras](Extras)
