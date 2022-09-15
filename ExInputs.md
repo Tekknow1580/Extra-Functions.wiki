@@ -2,6 +2,18 @@ All Kinds Of Extra Ways To Get Inputs From The User Using Popup Prompts.
 No Need To Dedicate A Small Part Of Your GUI For One Time Inputs. 
 Now Including Custom Buttons!
 
+# Basic Buttons
+Its Basically A Button, With Basic Customizations
+## Initialize
+```csharp
+// Create A New Instance
+var customButton = new BasicButton(buttonText, theFunOfTheButtnon);
+// Create Via A Preset
+var customButton = new BasicButton(theFunOfTheButtnon);
+```
+## Other Notes
+Used In This Popup Prompts.
+
 # Text Input Prompt
 A Popup Prompt That Asks For A Text Input
 ## Initialize
