@@ -1,5 +1,3 @@
-# Extra Functions Wiki
-
-* [Extras](Extras)
-* ExInputs
-* ExComponents
+# [Extras](Extras)
+# [ExInputs](ExInputs)
+# [ExComponents](ExComponents)
