@@ -115,9 +115,3 @@ ICommand command = new ExIcom(button_Click, click_Valid);
 ```
 ### Other Notes
 Its Wildly Used And Is Very Useful With xaml.
-
-# ExEnumes
-### Enumes
-All The Libraries Enums Are In Here.
-### Other Notes
-Some Enums Are Used By Multiple Objects ,But Not All Its Values Are Valid Of Every Object.
