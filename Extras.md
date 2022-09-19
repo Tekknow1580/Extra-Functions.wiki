@@ -14,6 +14,18 @@ ExFun.LoadFile(filePathOnClientPC, filePathInProject, toOverwriteClientFile);
 Overwrite Will Overwrite The File If It Exists.
 Perfect Use For Maintaining A Existents Of A File (In Your Project) Under The Applications Folder.
 
+## Copy Directory
+### Function 
+Copies A Directory (Folder) To A New Location.
+### Usage
+```csharp
+ExFun.CopyDir(sourceDirPath, destDirPath, toCopySubDir);
+```
+### Other Notes
+Will Copy The Directory And All Its Contents.
+Source Directory Will Be Pasted In The Destination Directory Including The Source Directory Name.
+Useful To Copy A Bunch Of Files At Ones.
+
 ## Connection Checker
 ### Function
 It Will Check If Your Program Is Connected To A Service Or Internet In General.
