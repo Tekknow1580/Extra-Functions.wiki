@@ -1,6 +1,8 @@
-All Kinds Of Extra Ways To Get Inputs From The User Using Popup Prompts. 
-No Need To Dedicate A Small Part Of Your GUI For One Time Inputs. 
-Now Including Custom Buttons!
+## **⚠️Warning: This Object Will No Longer Get Major Updates And Will Be Removed⚠️**
+
+* All Kinds Of Extra Ways To Get Inputs From The User Using Popup Prompts. 
+* No Need To Dedicate A Small Part Of Your GUI For One Time Inputs. 
+* Now Including Custom Buttons!
 
 # Basic Buttons
 Its Basically A Button, With Basic Customizations
@@ -60,3 +62,4 @@ var userRes = input.Show();
 ```
 ## Other Notes
 Not Much Different Than MessagBox.Show() Other Than The Custom Buttons
+
