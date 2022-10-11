@@ -14,7 +14,8 @@ var customButton = new BasicButton(theFunOfTheButtnon);
 ```
 ## Other Notes
 Used In This Popup Prompts.
-Now Supports Custom Click Events
+<br/>
+Now Supporting Custom Click Events.
 
 # Text Input Prompt
 A Simple Popup Prompt That Asks For A Text Input.
@@ -47,6 +48,7 @@ var value = Input.Value;
 ```
 ## Other Notes
 Useful If You Want The User To Pick A Option.
+<br/>
 A Advanced Model Of The Text Input Prompt.
 
 # Number Input Prompt
@@ -62,6 +64,8 @@ var userRes = Input.Show();
 // Value That The User Typed In Or Your Default Value
 var value = Input.Value;
 ```
+## Other Notes
+This Uses A Very Smart [NumericUpDown](https://github.com/Tekknow1580/Extra-Functions/wiki/ExComponents#numericupdown) Component.
 
 # DateTime Input Prompt
 A Popup Prompt That Asks For A Date.
