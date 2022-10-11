@@ -1,34 +1,37 @@
 # ExFun
-Any Signal Function Operators
+Any Single Function Operators.
 
 ## Load File
 ### Function 
-It Loads A File From Your Program To Where You Want It.
-It Will Create The Directory If Does Not Exist.
-If The File Exists Then Nothing Will Happen Otherwise It Will Copy The File Over.
+* It Loads A File From Your Program To Where You Want It.
+* It Will Create The Directory If Does Not Exist.
+* If The File Exists Then Nothing Will Happen Otherwise It Will Copy The File Over.
 ### Usage
 ```csharp
 ExFun.LoadFile(filePathOnClientPC, filePathInProject, toOverwriteClientFile);
 ```
 ### Other Notes
 Overwrite Will Overwrite The File If It Exists.
+<br/>
 Perfect Use For Maintaining A Existents Of A File (In Your Project) Under The Applications Folder.
 
 ## Copy Directory
 ### Function 
-Copies A Directory (Folder) To A New Location.
+* Copies A Directory (Folder) To A New Location.
 ### Usage
 ```csharp
 ExFun.CopyDir(sourceDirPath, destDirPath, toCopySubDir);
 ```
 ### Other Notes
 Will Copy The Directory And All Its Contents.
+<br/>
 Source Directory Will Be Pasted In The Destination Directory Including The Source Directory Name.
+<br/>
 Useful To Copy A Bunch Of Files At Ones.
 
 ## Connection Checker
 ### Function
-It Will Check If Your Program Is Connected To A Service Or Internet In General.
+* It Will Check If Your Program Is Connected To A Service Or Internet In General.
 ### Usage
 ```csharp
 ExFun.ConnectionChecker(failAfterATime, connectionURL);
@@ -36,12 +39,54 @@ ExFun.ConnectionChecker(failAfterATime, connectionURL);
 ### Other Notes
 Useful To Check If Your Project Has Internet Connection On A Client PC.
 
+## List To ObservaleCollection
+### Function
+* Converts A List To ObservableCollection
+### Usage
+```CSharp
+ExFun.ListToObservableCollection(list);
+ExFun.ListToObservableCollection(list, ref observableCollection);
+```
+### Other Notes
+ObservableCollection Does Not Have A AddRange Function.
+
+## Index Of Dictionary
+### Function
+* Gets The Index Of A Element In A Dictionary Based On Its Key Or Value
+### Usage
+```CSharp
+ExFun.IndexOfDictionary(dictionary, key);
+ExFun.IndexOfDictionary(dictionary, value);
+```
+### Other Notes
+Dictionary Does Not Have A IndexOf Function.
+
+## ToWeek
+### Function
+* Converts A DateTime OR Integer To The Name Of The Week.
+### Usage
+```CSharp
+ExFun.ToWeek(week, longString);
+```
+### Other Notes
+Returns A String Ex. "Fry" : (Long = true) "Fryday".
+
+## ToMonth
+### Function
+* Converts A DateTime OR Integer To The Name Of The Month.
+### Usage
+```CSharp
+ExFun.ToMonth(week, longString);
+```
+### Other Notes
+Returns A String Ex. "Feb" : (Long = true) "February".
+
 # ExMath
 Any Single Mathematical Functions Operators
 
 ## Round
 ### Function
-Used To Round A decimal To Any Flouting Point.
+* Used To Round A decimal To Any Flouting Point.
 ### Usage
 ```csharp
 ExMath.Round(valueToRound, pointToRoundTo);
@@ -51,7 +96,7 @@ Fairly Useless Dou To Math.Rount()
 
 # ExSettings
 ### Object
-Used To Maintain A Settings File For Your Program.
+* Used To Maintain A Settings File For Your Program.
 ### Usage
 ```csharp
 // Create A New Instance
@@ -82,11 +127,12 @@ settings.Save();
 ```
 ### Other Notes
 Supper Useful If You Want To Have A Easy And Simple Way To Store User Settings,
+<br/>
 If Your IDE Does Not Have One Built In.
 
 # ExLog
 ### Object
-Helps Manage Loging If You Want To Log Errors In The Project.
+* Helps Manage Loging If You Want To Log Errors In The Project.
 ### Usage
 ```csharp
 // Create A New Instance
@@ -103,7 +149,7 @@ Not That Useful, But Good For Server Software On A Schedule Where You Need To Lo
 
 # ExCMD
 ### Object
-A Small Object To House Console Commands
+* A Small Object To House Console Commands
 ### Usage
 ```csharp
 // Create A New Instance
@@ -114,7 +160,7 @@ Vary Basic But Can Keep All Your Console Commands Organized.
 
 # ExICom
 ### Object
-Create Custom WPF / xaml Commands
+* Create Custom WPF / xaml Commands
 ### Usage
 ```csharp
 // Example Methods
@@ -127,3 +173,13 @@ ICommand command = new ExIcom(button_Click, click_Valid);
 ```
 ### Other Notes
 Its Wildly Used And Is Very Useful With xaml.
+
+# ExCom
+### Object
+* A List Of Routable Commands For WPF.
+### Usage
+```CSharp
+// WIP
+```
+### Other Notes
+WIP
