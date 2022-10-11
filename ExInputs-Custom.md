@@ -1,5 +1,5 @@
 # Don't Like My Inputs?
-**No Problem! Now From `V 1.3.0` You Can Grate Your Own.**
+**No Problem! Now From `V 1.3.0` You Can Great Your Own.**
 
 ## Using Base Object
 You Can Easily Create A Your Own Input With Out All The Fuss.
