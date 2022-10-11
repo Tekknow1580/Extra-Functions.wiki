@@ -17,10 +17,10 @@ var customButton = new BasicButton(theFunOfTheButtnon);
 Used In This Popup Prompts.
 
 # Text Input Prompt
-A Popup Prompt That Asks For A Text Input
+A Popup Prompt That Asks For A Text Input.
 ## Initialize
 ```csharp
-var input = ExInput(window Parent, title, propmptText, defaultValue, basicButtons[])
+var input = ExInput(windowParent, title, propmptText, defaultValue, basicButtonsArray)
 ```
 ## Usage
 ```csharp
@@ -30,7 +30,7 @@ var userRes = input.Show();
 var value = input.Value;
 ```
 ## Other Notes
-Standard Text Input Prompt
+Standard Text Input Prompt.
 
 # Combo Input Prompt
 A Text Input Prompt, But With Choices
@@ -47,10 +47,10 @@ var value = input.Value;
 ```
 ## Other Notes
 Useful If You Want The User To Pick A Option.
-A Advanced Model Of The Text Input Prompt
+A Advanced Model Of The Text Input Prompt.
 
 # Message Input Prompt
-A Message Box
+A Message Box.
 ## Initialize
 ```csharp
 var input = ExInput(window Parent, title, propmptText, icon, basicButtons[])
@@ -61,5 +61,5 @@ var input = ExInput(window Parent, title, propmptText, icon, basicButtons[])
 var userRes = input.Show();
 ```
 ## Other Notes
-Not Much Different Than MessagBox.Show() Other Than The Custom Buttons
+Not Much Different Than MessagBox.Show() Other Than The Custom Buttons.
 
