@@ -109,4 +109,4 @@ public bool Show()
 }
 ```
 * Now You Have A Base Object.
-* Follow `Using Base Object` Instructions To Continue.
+* Follow [Using Base Object](https://github.com/Tekknow1580/Extra-Functions/wiki/ExInputs-Custom#using-base-object) Instructions To Continue.
