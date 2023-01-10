@@ -7,37 +7,37 @@ Any Single Function Operators.
 * It Will Create The Directory If Does Not Exist.
 * If The File Exists Then Nothing Will Happen Otherwise It Will Copy The File Over.
 ### Usage
-```csharp
+```CSharp
 ExFun.LoadFile(filePathOnClientPC, filePathInProject, toOverwriteClientFile);
 ```
 ### Other Notes
 Overwrite Will Overwrite The File If It Exists.
 <br/>
-Perfect Use For Maintaining A Existents Of A File (In Your Project) Under The Applications Folder.
+Perfect Use For Maintaining Existents Of A File (In Your Project) Under The Applications Folder.
 
 ## Copy Directory
 ### Function 
 * Copies A Directory (Folder) To A New Location.
 ### Usage
-```csharp
+```CSharp
 ExFun.CopyDir(sourceDirPath, destDirPath, toCopySubDir);
 ```
 ### Other Notes
 Will Copy The Directory And All Its Contents.
 <br/>
-Source Directory Will Be Pasted In The Destination Directory Including The Source Directory Name.
+Source Directory Will Be Copied Into The Destination Directory Including The Source Directory Name.
 <br/>
 Useful To Copy A Bunch Of Files At Ones.
 
 ## Connection Checker
 ### Function
-* It Will Check If Your Program Is Connected To A Service Or Internet In General.
+* It Will Check If Your Program Is Connected To A Service Or The Internet In General.
 ### Usage
-```csharp
+```CSharp
 ExFun.ConnectionChecker(failAfterATime, connectionURL);
 ```
 ### Other Notes
-Useful To Check If Your Project Has Internet Connection On A Client PC.
+Useful To Check If Your Project Has An Internet Connection On A Client PC.
 
 ## List To ObservaleCollection
 ### Function
@@ -81,24 +81,34 @@ ExFun.ToMonth(week, longString);
 ### Other Notes
 Returns A String Ex. "Feb" : (Long = true) "February".
 
+## ClearCurrentConsoleLine
+### Function
+* Clears The Current Line In The Console.
+### Usage
+```CSharp
+ExFun.ClearCurrentConsoleLine();
+```
+### Other Notes
+Only use Is In A Console App.
+
 # ExMath
 Any Single Mathematical Functions Operators
 
 ## Round
 ### Function
-* Used To Round A decimal To Any Flouting Point.
+* Used To Round A decimal / Double To Any Floating Point.
 ### Usage
-```csharp
+```CSharp
 ExMath.Round(valueToRound, pointToRoundTo);
 ```
 ### Other Notes
-Fairly Useless Dou To Math.Rount()
+Fairly Useless Dou To Math.Rount(). But Does Feel More Reliable.
 
 # ExSettings
 ### Object
 * Used To Maintain A Settings File For Your Program.
 ### Usage
-```csharp
+```CSharp
 // Create A New Instance
 var settings = new ExSettings(directoryToSaveSettingsFile, extensionToUse); // Create A New Settings File If Not Exist
 var settings = new ExSettings(fullPathToSettingsFile); // Load In A Existing File;
@@ -132,9 +142,9 @@ If Your IDE Does Not Have One Built In.
 
 # ExLog
 ### Object
-* Helps Manage Loging If You Want To Log Errors In The Project.
+* Helps Manage Logging If You Want To Log Errors In The Project.
 ### Usage
-```csharp
+```CSharp
 // Create A New Instance
 var log = ExLog(fileName, directoryToStoreTheLogFile, extensionType); 
 
@@ -151,7 +161,7 @@ Not That Useful, But Good For Server Software On A Schedule Where You Need To Lo
 ### Object
 * A Small Object To House Console Commands
 ### Usage
-```csharp
+```CSharp
 // Create A New Instance
 var cmds = new ExCMD(commandName, whatItDoes, userFrendlyHelpText);
 ```
@@ -160,7 +170,7 @@ Vary Basic But Can Keep All Your Console Commands Organized.
 
 # ExICom
 ### Object
-* Create Custom WPF / xaml Commands
+* Create Custom WPF / XAML Commands
 ### Usage
 ```csharp
 // Example Methods
@@ -172,7 +182,7 @@ ICommand command = new ExIcom(button_Click, click_Valid);
 // Connect Command To Component
 ```
 ### Other Notes
-Its Wildly Used And Is Very Useful With xaml.
+It's Wildly Used And Very Useful With XAML.
 
 # ExCom
 ### Object
