@@ -1,5 +1,15 @@
 # Extra Styles - For Existing Components
-
+## Implementation
+```XAML
+<Window.Resources>
+    <ResourceDictionary>
+        <ResourceDictionary.MergedDictionaries>
+            <!--The Style. For Ex:-->
+            <!--<ResourceDictionary Source="/ExtraFunctions;component/ExStyles/Win10DataGridStyle.xaml"/>-->
+        </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
+</Window.Resources>
+```
 ## WPF DataGrid
 ### Not Windows 7 Style
 Vary Basic Style. It's Good For Demos Or Unknow Styles That Isn't Win 7.
