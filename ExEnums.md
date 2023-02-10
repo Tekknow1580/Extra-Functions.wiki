@@ -1,40 +1,38 @@
 All The Libraries Enums Are In Here.
 
 # Icons
+An Invalid / Not Implemented Type Will Result In An Placeholder Icon.
 * None
 * Info
 * Notify
 * Question
 * Warning
 * Error
-## Other Notes
-An Invalid / Not Implemented Type Will Result In A Ugly Template Icon
 
 # FileType
+This Enum Is Used By Multiple Objects, But Not All Its Values Are Valid Of Every Object.
 * txt
 * dat
 * log
-## Other Notes
-Some Enums Are Used By Multiple Objects, But Not All Its Values Are Valid Of Every Object.
 
 # ButtonResult
+None: Will Prevent The Prompt From Closing.
 * Node
 * Accept
 * Cancel
 * Retry
-## Other Notes
-None: Will Prevent The Prompt From Closing.
-
-# PropertyType
-* Text
-* Number
-* Combo
-## Other Notes
-Used For PropertyViewItem To Determent The Type Of Input.
 
 # SelectionType
-* One
-* Many
-## Other Notes
 Used For Groupboxes To Determent The Selection Method.
 Will Be Replaysed By SelectionMode (Build-In)
+* One
+* Many
+
+# ImageAlignment
+Used To Align The Image For The `ImageButton` Component. 
+May Be Renamed For More Universal Uses.
+* Top
+* Bottom
+* Left
+* Right
+* Center
