@@ -1,5 +1,5 @@
-## **⚠️Warning: This Object Will No Longer Get Major Updates And Will Be Removed⚠️**
-
+## **⚠️Warning: This Object Only Exists In V1.4.1 And Below⚠️**
+* This Page Will Be Removed.
 * All Kinds Of Extra Ways To Get Inputs From The User Using Popup Prompts. 
 * No Need To Dedicate A Small Part Of Your GUI For One Time Inputs. 
 * Now Including Custom Buttons!
@@ -47,7 +47,7 @@ var value = input.Value;
 ```
 ## Other Notes
 Useful If You Want The User To Pick A Option.
-A Advanced Model Of The Text Input Prompt.
+An Advanced Model Of The Text Input Prompt.
 
 # Message Input Prompt
 A Message Box.
