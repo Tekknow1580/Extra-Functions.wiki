@@ -8,6 +8,7 @@ An Invalid / Not Implemented Type Will Result In An Placeholder Icon.
 * Question
 * Warning
 * Error
+* Critical
 
 # FileType
 This Enum Is Used By Multiple Objects, But Not All Its Values Are Valid Of Every Object.
