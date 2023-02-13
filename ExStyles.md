@@ -11,6 +11,10 @@
 </Window.Resources>
 ```
 ## WPF DataGrid
+Some Styles Prevents The Use Of SelectedItems Property. To Get The Selected Items Use This Instead : 
+```CSharp
+myDataGrid.SelectedCells.Select(Cell => Cell.Item).ToList();
+```
 ### Not Windows 7 Style
 Vary Basic Style. It's Good For Demos Or Unknow Styles That Isn't Win 7.
 ```XAML
