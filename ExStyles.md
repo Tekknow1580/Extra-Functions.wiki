@@ -98,6 +98,14 @@ A Somewhat Close Attempt In A Windows 10 Style. For Win 10 Themed Applications.
 ### Windows 11 Style
 A Somewhat Close Attempt In A Windows 11 Style. For Win 11 Themed Applications.
 ```XAML
-<ResourceDictionary Source="/ExtraFunctions;component/ExStyles/Win11LComboBoxStyle.xaml"/>
+<ResourceDictionary Source="/ExtraFunctions;component/ExStyles/Win11ComboBoxStyle.xaml"/>
 ```
-![image](https://user-images.githubusercontent.com/103195673/218007252-d5a3e64b-27cb-4570-b588-0d794e31fe60.png)
+![image](https://user-images.githubusercontent.com/103195673/228508533-761b9be9-7a8e-40b7-890c-370c49d77b00.png)
+
+## WPF TextBox
+### Windows 11 Style
+A Somewhat Close Attempt In A Windows 11 Style. For Win 11 Themed Applications.
+```XAML
+<ResourceDictionary Source="/ExtraFunctions;component/ExStyles/Win11TextBoxStyle.xaml"/>
+```
+![image](https://user-images.githubusercontent.com/103195673/228508607-ab3c7c74-dba6-4bb3-aed7-84eecb5c9d4e.png)
