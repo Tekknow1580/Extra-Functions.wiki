@@ -35,6 +35,16 @@ A Markup Of A Button Including An Image.
 private void ImageButton_Click(object sender, RoutedEventArgs e) {}
 ```
 
+## Switch
+An Alternative CheckBox That Fits Newer Applications.
+<br/>
+![image](https://user-images.githubusercontent.com/103195673/228507043-64fab01c-176c-488e-a43b-4e604872bfd9.png)
+
+### Implementation
+```XAML
+<ex:Switch isChecked="true"/>
+```
+
 ## DatePicker
 A Better Looking And Working DatePicker That The Build In One.
 <br/>
